@@ -12,10 +12,10 @@ A player's armor slot contains an armor item which typically boosts defense. Arm
 
 A player's weapon slot contains an item which typically boosts damage. Weapons can be enchanted with a spell that affects projectile trajectory (by being invoked continuously). Enchanting weapons is achieved at a high level.
 
-## Projectile Enhancements
+### Projectile Enhancements
 
 A player's projectile slot contains an item whose spell is enchanted on impact and alters the effect of the projectile.
 
-## Papyri and Staffs
+### Papyri and Staffs
 
 Papyri are items whose spells can be invoked when the player presses a hotkey. Each papyrus has a cooldown based on the complexity of the associated spell. Staffs are similar to papyri, but rather than casting the spell when their hotkey is pressed, they transfer it onto a nearby entity (cursing or buffing it).
