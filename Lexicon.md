@@ -10,6 +10,11 @@
 * to the south of
 * around
 
+### Pronouns
+
+* it (i.e. position of projectile)
+* me (i.e. position of shooter)
+
 ### Verbs
 
 * burn
