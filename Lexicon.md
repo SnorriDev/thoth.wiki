@@ -1,13 +1,13 @@
-### Adverbs
+### Locative Prepositions
 
-* forth
+* in front of
 * behind
-* to the left
-* to the right
-* to the east
-* to the west
-* to the north
-* to the south
+* to the left of
+* to the right of
+* to the east of
+* to the west of
+* to the north of
+* to the south of
 * around
 
 ### Verbs
