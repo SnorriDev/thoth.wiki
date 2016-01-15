@@ -12,7 +12,7 @@ A player's weapon slot contains an item which typically boosts damage. Weapons c
 
 ### Projectile Enhancements
 
-A player's projectile slot contains an item whose spell is enchanted on impact and alters the effect of the projectile.
+A player's projectile slot contains an item whose spell is invoked on impact and alters the effect of the projectile.
 
 ### Papyri and Staffs
 
