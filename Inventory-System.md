@@ -1,5 +1,3 @@
-## Player Inventory
-
 The player inventory consists of armor, weapon, projectile enhancements, and papyrus slots. Each slot can only hold specific items, but all item types can be stored in chests. All chests have synced inventories and can typically be found at the start of a level.
 
 ### Armor
