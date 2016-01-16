@@ -1,0 +1,56 @@
+==Series overview==
+<onlyinclude>{{Series overview
+| color1     = #BFF8B5
+| link1      = <includeonly>List of SpongeBob SquarePants episodes</includeonly>#Season 1 (1999–2000)
+| episodes1  = 20
+| start1     = {{Start date|1999|5|1}}
+| end1       = {{End date|2000|4|8}}
+
+| color2     = #FFE6B7
+| link2      = <includeonly>List of SpongeBob SquarePants episodes</includeonly>#Season 2 (2000–02)
+| episodes2  = 20
+| start2     = {{Start date|2000|10|26}}
+| end2       = {{End date|2002|9|6}}
+
+| color3     = #73B1B7
+| link3      = <includeonly>List of SpongeBob SquarePants episodes</includeonly>#Season 3 (2001–04)
+| episodes3  = 20
+| start3     = {{Start date|2001|10|5}}
+| end3       = {{End date|2004|10|11}}
+
+| color4     = #FFE1EF
+| link4      = <includeonly>List of SpongeBob SquarePants episodes</includeonly>#Season 4 (2005–07)
+| episodes4  = 20
+| start4     = {{Start date|2005|5|6}}
+| end4       = {{End date|2007|7|24}}
+
+| color5     = #FAF75B
+| link5      = <includeonly>List of SpongeBob SquarePants episodes</includeonly>#Season 5 (2007–09)
+| episodes5  = 20
+| start5     = {{Start date|2007|2|19}}
+| end5       = {{End date|2009|7|19}}
+
+| color6     = #454683
+| link6      = <includeonly>List of SpongeBob SquarePants episodes</includeonly>#Season 6 (2008–10)
+| episodes6  = 26
+| start6     = {{Start date|2008|3|3}}
+| end6       = {{End date|2010|7|5}}
+
+| color7     = #74E387
+| link7      = <includeonly>List of SpongeBob SquarePants episodes</includeonly>#Season 7 (2009–11)
+| episodes7  = 26
+| start7     = {{Start date|2009|7|19}}
+| end7       = {{End date|2011|6|11}}
+
+| color8     = #F8DAFF
+| link8      = <includeonly>List of SpongeBob SquarePants episodes</includeonly>#Season 8 (2011–12)
+| episodes8  = 26
+| start8     = {{Start date|2011|3|26}}
+| end8       = {{End date|2012|12|6}}
+
+| color9     = #4DD4E8
+| link9      = <includeonly>List of SpongeBob SquarePants episodes</includeonly>#Season 9 (2012–15)
+| start9     = {{Start date|2012|7|21}}
+
+<!--AS PER WP:TVOVERVIEW, DO NOT ADD SEASON 10 UNTIL A TABLE CAN BE CREATED FOR IT!-->
+}}</onlyinclude>
