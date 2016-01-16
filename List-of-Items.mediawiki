@@ -1,5 +1,5 @@
 ==Series overview==
-<onlyinclude>{{Series overview
+{{Series overview
 | color1     = #BFF8B5
 | link1      = <includeonly>List of SpongeBob SquarePants episodes</includeonly>#Season 1 (1999–2000)
 | episodes1  = 20
@@ -53,4 +53,4 @@
 | start9     = {{Start date|2012|7|21}}
 
 <!--AS PER WP:TVOVERVIEW, DO NOT ADD SEASON 10 UNTIL A TABLE CAN BE CREATED FOR IT!-->
-}}</onlyinclude>
+}}
