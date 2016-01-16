@@ -1,5 +1,6 @@
 ### Locative Prepositions
 
+* to
 * in front of
 * behind
 * to the left of
@@ -10,13 +11,16 @@
 * to the south of
 * around
 
-### Pronouns
+### Nouns
 
-* it (i.e. position of projectile)
-* me (i.e. position of shooter)
+* it - position of projectile
+* me - position of shooter
 
 ### Verbs
 
 * burn
 * freeze
 * explode
+* go - moves the first person object towards a location
+* see - returns true if something is visible to something
+* hear - returns true if something is audible to something
