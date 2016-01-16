@@ -13,14 +13,15 @@
 
 ### Nouns
 
-* it - position of projectile
+* it - position of projectile during flight, enemy on contact
 * me - position of shooter
 
 ### Verbs
 
-* burn
-* freeze
-* explode
+* burn - transitive or intransitive, in which case it targets the spot under the projectile
+* freeze - transitive or intransitive, in which case it targets the spot under the projectile
+* explode - always intransitive
 * go - moves the first person object towards a location
+* seek - moves towards a target object (similar to go)
 * see - returns true if something is visible to something
 * hear - returns true if something is audible to something
