@@ -1,8 +1,8 @@
 ### Locative Prepositions
 
-* to (position) - r
-* to (entity) - n
-* in/at/with - m
+* to (position) - `r`
+* to (entity) - `n`
+* in/at/with - `m`
 * in front of
 * behind
 * to the left of
@@ -13,10 +13,13 @@
 * to the south of
 * around
 
-### Nouns
+### Pronouns
 
 * it - position of projectile during flight, enemy on contact
 * me - position of shooter
+
+### Nouns
+* tree - `jAm`
 
 ### Verbs
 
