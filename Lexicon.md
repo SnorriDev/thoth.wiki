@@ -18,7 +18,7 @@
 * it - position of projectile during flight, enemy on contact
 * me - position of shooter
 
-Look here for information about pronouns in ME http://www.ancient-egypt.org/_v3d/index.html
+Look here for information about pronouns in ME: http://www.ancient-egypt.org/_v3d/index.html
 
 ### Nouns
 * tree - `jAm`
