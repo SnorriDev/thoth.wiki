@@ -1,6 +1,8 @@
 ### Locative Prepositions
 
-* to
+* to (position) - r
+* to (entity) - n
+* in/at/with - m
 * in front of
 * behind
 * to the left of
@@ -22,6 +24,8 @@
 * freeze - transitive or intransitive, in which case it targets the spot under the projectile
 * explode - always intransitive
 * go - moves the first person object towards a location
-* seek - moves towards a target object (similar to go)
-* see - returns true if something is visible to something
-* hear - returns true if something is audible to something
+* seek - moves towards a target object (similar to go) ``
+* see - returns true if something is visible to something `mAA`
+* hear - returns true if something is audible to something `sDm`
+
+Potentially also include relative forms
