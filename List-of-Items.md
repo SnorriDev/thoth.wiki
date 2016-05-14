@@ -1,4 +1,4 @@
-Item ID | Item Name | Type | Max Quantity | Notes
+Item ID | Item Name | Slot Type | Max Quantity | Notes
 --- | --- | --- | --- | ---
 0 | Papyrus | Spell | 1 | (Write text on it?) Can be enchanted onto something else, or invoked without target
 1 | Armor | Armor | 1 | Enchant this to do something OnDamage
