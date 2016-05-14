@@ -5,3 +5,5 @@ Item ID | Item Name | Slot Type | Max Quantity | Notes
 2 | Sling | Weapon | 1 | Enchant this to do something OnHit
 3 | Pellet | Projectile | Inf | Enchant this to do something OnMove
 4 | Staff | Spell | 1 | Enchant this to do something against targeted entity
+
+TODO: higher tier weapons (arrows, bows) with more verbs
