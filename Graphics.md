@@ -8,7 +8,14 @@ Fantasy Ancient Egyptian Pixel Art
 
 Tiles are arranged in a space-filling array called a Level, with each position (i, j) holding a Tile enum (e.g. TREE, GRASS, etc.). Thus, Tiles will be used to draw the game's background as well as to differentiate pathable and non-pathable terrain.
 
-All Tile textures are to be specified in a file textures.jpg. Each texture has dimensions 32x32. Textures in textures.jpg are ordered by Tile ID (Note that this system is very similar to Minecraft's. If it is unclear, check out some stuff about the Minecraft texture system online).
+All Tile textures are to be specified in a file textures.jpg. Each texture has dimensions 32x32. Textures in textures.jpg are ordered by Tile ID. Here is a list of tiles with
+
+* Sand 1 (Ideally, multiple varieties)
+* Wall (Ideally, multiply varieties)
+* Palm Tree
+* Water
+* Rock
+* Grass
 
 ### Entities
 
