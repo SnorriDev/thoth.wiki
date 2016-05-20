@@ -4,7 +4,7 @@ There are two general classes of objects which will be rendered on the screen: E
 
 Tiles are arranged in a space-filling array called a Level, with each position (i, j) holding a Tile enum (e.g. TREE, GRASS, etc.). Thus, Tiles will be used to draw the game's background as well as to differentiate pathable and non-pathable terrain.
 
-All Tile textures are to be specified in a file textures.jpg. Each texture has dimensions 32x32. The order of the textures in textures.jpg corresponds to each Tile ID (Note that this system is very similar to Minecraft's. If it is unclear, check out some reference material on the Minecraft texture system).
+All Tile textures are to be specified in a file textures.jpg. Each texture has dimensions 32x32. Textures in textures.jpg are ordered by Tile ID (Note that this system is very similar to Minecraft's. If it is unclear, check out some stuff about the Minecraft texture system online).
 
 ### Entities
 
