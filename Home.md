@@ -8,7 +8,7 @@ A 2D level-based game _a la_ Binding of Isaac. The distinctive thing about this 
 
 ### Progression
 
-The goal of the game is to beat levels. Players find various items and "vocabulary elements" along to the way to upgrade their character and spellcasting abilities. Items and most specialized vocabulary words are random, whereas certain words like prepositions with abstract semantics are given to the player at specific times.
+The goal of the game is to beat levels. Players find various items and "vocabulary elements" along to the way to upgrade their character and spellcasting abilities. Certain words like prepositions with abstract semantics are given to the player at specific times, but MOST items and specialized vocabulary words are found randomly. Once I vocabulary element is unlocked, players can use it to craft spells in any way that they want.
 
 ### Levels
 
