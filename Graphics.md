@@ -1,5 +1,9 @@
 There are two general classes of objects which will be rendered on the screen: Entities and Tiles.
 
+### Art Style, in One Phrase
+
+Fantasy Ancient Egyptian Pixel Art
+
 ### Tiles
 
 Tiles are arranged in a space-filling array called a Level, with each position (i, j) holding a Tile enum (e.g. TREE, GRASS, etc.). Thus, Tiles will be used to draw the game's background as well as to differentiate pathable and non-pathable terrain.
