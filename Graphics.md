@@ -1,0 +1,11 @@
+There are two general classes of objects which will be rendered on the screen: Entities and Tiles.
+
+### Tiles
+
+Tiles are arranged in a space-filling array called a Level, with each position (i, j) holding a corresponding Tile ID (e.g. Tree, Grass, etc.). Thus, Tiles will be used to draw the game's background as well as to differentiate pathable and non-pathable terrain.
+
+All Tile textures are to be specified in a file textures.jpg. Each texture has dimensions 32x32. The order of the textures in textures.jpg corresponds to each Tile ID (Note that this system is very similar to Minecraft's. If it is unclear, check out some reference material on the Minecraft texture system).
+
+### Entities
+
+Entities are dynamic objects in the game world. Each Entity has a position in the world, as well as a radius. Thus, Entities can be easily moved around, and positions between them can be detected. Although all Entities have circular colliders, their visual sprites can take any shape. One entity should have multiple sprites which can be alternated to create the appearance of walking, attacking, etc.
