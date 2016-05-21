@@ -10,7 +10,7 @@ This game is 2D and will be rendered in top-down view. Visual elements can be 2.
 
 Tiles are arranged in a space-filling array called a Level, with each position (i, j) holding a Tile enum (TREE, SAND, etc.). Thus, Tiles will be used to draw the game's background as well as to differentiate pathable and non-pathable terrain.
 
-Tile textures have pixel dimensions 32x32. Gradient tiles like sand should fit together continuously (like in Minecraft). Here is a preliminary list of basic tiles. Other tiles welcome at artists' discretion!
+Tile textures have pixel dimensions 32x32. Gradient Tiles like sand should fit together continuously (like in Minecraft). Here is a preliminary list of basic Tiles. Other Tiles welcome at artists' discretion!
 
 * Sand (Multiple varieties)
 * Wall (Multiply varieties)
