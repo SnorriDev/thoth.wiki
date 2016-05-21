@@ -1,6 +1,6 @@
 ## Art Style, in One Phrase
 
-Fantasy Ancient Egyptian Pixel Art
+> Fantasy Ancient Egyptian pixel art
 
 ## Visual Elements
 
