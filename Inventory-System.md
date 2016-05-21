@@ -10,10 +10,14 @@ A player's armor slot contains an armor item which typically boosts defense. Arm
 
 A player's weapon slot contains an item which typically boosts damage. Weapons can be enchanted with a spell that affects projectile trajectory (by being invoked continuously). The basic sling is not enchantable, but once a player find rarer weapons (like bows), they can enchant it.
 
-### Projectile Enhancements
+### Projectiles
 
-A player's projectile slot contains an item whose spell is invoked on impact and alters the effect of the projectile. All projectiles are enchantable.
+A player's projectile slot contains an item whose spell is invoked on impact and alters the effect of the projectile. All projectiles, including the basic sling pellet, are enchantable. Firing does **not** exhaust ammo. The point of selecting a projectile is just to modify your attack.
 
 ### Papyri and Staffs
 
 Papyri are items whose spells can be invoked when the player presses a hotkey. Each papyrus has a cooldown based on the complexity of the associated spell. Staffs are similar to papyri, but rather than casting the spell when their hotkey is pressed, they transfer it onto a nearby entity (cursing or buffing it). Staffs and papyri are found along with other items.
+
+## Spell Enchantment Progression
+
+Because basic projectiles can be enchanted, the player's first experience with enchanting will be with those. At some point, they will receive a papyrus as non-random loot. At some point after this, they will receive a common bow (which is an enchantable weapon) as non-common loot. Acquisition of armor, staffs, and rare items in the other categories will be RNG.
