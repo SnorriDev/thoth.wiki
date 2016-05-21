@@ -6,17 +6,21 @@ Fantasy Ancient Egyptian Pixel Art
 
 ### Tiles
 
-Tiles are arranged in a space-filling array called a Level, with each position (i, j) holding a Tile enum (e.g. TREE, GRASS, etc.). Thus, Tiles will be used to draw the game's background as well as to differentiate pathable and non-pathable terrain.
+Tiles are arranged in a space-filling array called a Level, with each position (i, j) holding a Tile enum (TREE, SAND, etc.). Thus, Tiles will be used to draw the game's background as well as to differentiate pathable and non-pathable terrain.
 
-All Tile textures are to be specified in a file textures.jpg. Each texture has dimensions 32x32. Textures in textures.jpg are ordered by Tile ID. Here is a list of tiles with
+Tile textures have dimensions 32x32. Ideally, adjacent tiles of the same type will fit together seamlessly (like in Minecraft). Here is a preliminary list of tiles:
 
 * Sand 1 (Ideally, multiple varieties)
 * Wall (Ideally, multiply varieties)
 * Palm Tree
 * Water
+* Abyss
 * Rock
 * Grass
 
 ### Entities
 
 Entities are dynamic objects in the game world. Each Entity has a position in the world, as well as a radius. Thus, Entities can be easily moved around, and collisions between them can be detected. Although all Entities have circular colliders, their visual sprites can take any shape. One entity should have multiple sprites which can be alternated to create the appearance of walking, attacking, etc.
+
+All units (the player, enemy mummies, etc.) will be represented as entities. In addition, projectiles which units fire are also entities. Finally, static scenery that doesn't quite fit into the grid (e.g. a large pyramid image) can be drawn as an entity.
+
