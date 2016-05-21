@@ -4,21 +4,22 @@
 
 ## Visual Elements
 
-There are two general classes of objects which will be rendered on the screen: Entities and Tiles.
+This game is 2D and will be rendered in top-down view. Visual elements can be 2.5D (i.e. they can incorporate perspective/pretend to be 3D even if they are actually 2D as far as the game is concerned). There are two general classes of objects which will be rendered on the screen: Entities and Tiles.
 
 ### Tiles
 
 Tiles are arranged in a space-filling array called a Level, with each position (i, j) holding a Tile enum (TREE, SAND, etc.). Thus, Tiles will be used to draw the game's background as well as to differentiate pathable and non-pathable terrain.
 
-Tile textures have pixel dimensions 32x32. Ideally, gradient tiles like sand should fit together continuously (like in Minecraft). Here is a preliminary list of basic tiles. Other tiles welcome at artists' discretion!
+Tile textures have pixel dimensions 32x32. Gradient tiles like sand should fit together continuously (like in Minecraft). Here is a preliminary list of basic tiles. Other tiles welcome at artists' discretion!
 
-* Sand 1 (Ideally, multiple varieties)
-* Wall (Ideally, multiply varieties)
+* Sand (Multiple varieties)
+* Wall (Multiply varieties)
 * Palm Tree
 * Water
 * Abyss
 * Rock
 * Grass
+* Column
 
 ### Entities
 
