@@ -10,7 +10,7 @@ There are two general classes of objects which will be rendered on the screen: E
 
 Tiles are arranged in a space-filling array called a Level, with each position (i, j) holding a Tile enum (TREE, SAND, etc.). Thus, Tiles will be used to draw the game's background as well as to differentiate pathable and non-pathable terrain.
 
-Tile textures have dimensions 32x32. Ideally, gradient tiles like sand should fit together continuously (like in Minecraft). Here is a preliminary list of tiles:
+Tile textures have dimensions 32x32. Ideally, gradient tiles like sand should fit together continuously (like in Minecraft). Here is a preliminary list of basic tiles. Additions are up to artists' discretion.
 
 * Sand 1 (Ideally, multiple varieties)
 * Wall (Ideally, multiply varieties)
