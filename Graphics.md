@@ -1,8 +1,10 @@
-There are two general classes of objects which will be rendered on the screen: Entities and Tiles.
-
-### Art Style, in One Phrase
+## Art Style, in One Phrase
 
 Fantasy Ancient Egyptian Pixel Art
+
+## Visual Elements
+
+There are two general classes of objects which will be rendered on the screen: Entities and Tiles.
 
 ### Tiles
 
