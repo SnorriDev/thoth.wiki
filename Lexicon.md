@@ -15,6 +15,8 @@
 
 ### Pronouns
 
+Grammar will have suffix pronouns and object pronouns for each of the following.
+
 * it - position of projectile during flight, enemy on contact
 * me - position of shooter
 
