@@ -1,8 +1,8 @@
 ### Locative Prepositions
 
-* to (position) - `r`
-* to (entity) - `n`
-* in/at/with - `m`
+* to (position) `r`
+* to (entity) `n`
+* in/at/with `m`
 * in front of
 * behind
 * to the left of
@@ -23,16 +23,16 @@ Grammar will have suffix pronouns and object pronouns for each of the following.
 Look here for information about pronouns in ME: http://www.ancient-egypt.org/_v3d/index.html
 
 ### Nouns
-* tree - `jAm`
+* tree `jAm`
+* bww `bit`
+* sand `say`
+* sandstone `rwdt`
 
 ### Verbs
 
-* burn - transitive or intransitive, in which case it targets the spot under the projectile
-* freeze - transitive or intransitive, in which case it targets the spot under the projectile
+* burn `mAX` - transitive or intransitive, in which case it targets the spot under the projectile
 * explode - always intransitive
-* go - moves the first person object towards a location
-* seek - moves towards a target object (similar to go) ``
-* see - returns true if something is visible to something `mAA`
-* hear - returns true if something is audible to something `sDm`
-
-Potentially also include relative forms
+* go `pri` - moves the object in a direction ? or to location
+* seek `gmi` - moves towards a target object or location
+* see `mAA` - returns true if something is visible to something
+* hear `sDm` - returns true if something is audible to something
