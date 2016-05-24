@@ -27,3 +27,11 @@ Entities are dynamic objects in the game world. Each Entity has a position in th
 
 All units (the player, enemy mummies, etc.) will be represented as entities. In addition, projectiles which units fire are also entities. Finally, static scenery that doesn't quite fit into the grid (e.g. a large pyramid image) can be drawn as an entity.
 
+Examples of entities needed:
+* Player
+* Enemies
+* Pots
+* Projectiles
+* Fire
+* Spikes
+* Background images
