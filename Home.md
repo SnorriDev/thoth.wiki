@@ -12,4 +12,4 @@ The goal of the game is to beat levels. Players find various items and "vocabula
 
 ### Levels
 
-There will be some pre-designed floors. These sections should create puzzle-game like gameplay where the player must use spells to get past obstacles. Level design should also incorporate some randomly generated floors, but the exact balance of RNG and static content will be up to level designers.
+Floors will follow a set of basic guidelines, but will overall be randomly generated. These sections should create puzzle-game like gameplay where the player must use spells to get past obstacles and enemies. The exact balance of RNG and static content will be up to level designers, and should include various different interactive objects to progress and develop as the game goes on.
