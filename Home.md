@@ -10,6 +10,8 @@ A 2D level-based game _a la_ Binding of Isaac. The distinctive thing about this 
 
 The goal of the game is to beat levels. Players find various items and "vocabulary elements" along to the way to upgrade their character and spellcasting abilities. Certain words like prepositions with abstract semantics are given to the player at specific times, but MOST items and specialized vocabulary words are found randomly. Once a vocabulary element is unlocked, players can use it to write spells in any way they want.
 
+To enhance replay-ability, there should be a large amount of spells that must be unlocked by performing certain feats within the game. All of the spells and floors are randomized throughout the game, which will make each play-through a completely new experience than the others.
+
 ### Levels
 
 Floors will follow a set of basic guidelines, but will overall be randomly generated. These sections should create puzzle-game like gameplay where the player must use spells to get past obstacles and enemies. The exact balance of RNG and static content will be up to level designers, and should include various different interactive objects to progress and develop as the game goes on.
