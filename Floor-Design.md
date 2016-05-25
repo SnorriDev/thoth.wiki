@@ -1,0 +1,29 @@
+## How the Floors Work
+
+The floors should represent a theme of progression through the game. It should look more and more challenging as the game goes through design wise, and the environment and enemies should adapt along with the floor. For example, if the level has a large amount of lava, the enemies should be more rocky, or fire-y than usual to fit the environment they are in.
+
+There should be around 2-3 floors of a level theme before it progresses, or simply have longer levels. It should be almost a gradient of depth, as in, an ice level shouldn't progress immediately to a desert level, there should be something like a tundra and a mountain in-between.
+
+There should be multiple paths the player should go to, but with an overall endpoint. This can either be tree based with different end points, or secret level based with alternate paths that may have hidden areas, enemies, etc.
+
+Thematically, there are multiple ways this could go. Venturing through the pyramid, the path to reach the throne, climbing up to reach the home of the gods, etc.
+
+### Theme Examples
+
+Journey to Egypt Theme
+* City
+* Forrest
+* Plains
+* River
+* Dessert
+* Egypt
+* Underworld
+
+Trip Through the Pyramids Theme
+* Ancient City
+* Entrance to the Pyramids
+* First Layer Inside (Bricks, mummies, standard stuff)
+* Darker Pyramids
+* The Volcano
+* The Cursed Tombs
+* The Sarcophagus
