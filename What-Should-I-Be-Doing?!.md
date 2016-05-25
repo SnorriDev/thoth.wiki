@@ -8,3 +8,6 @@ Use a pixel-based image editing program like MS Paint or Fireworks (or something
 
 ## Music
 Start composing some themes for places like title, and different location themes. Remember to keep within the theme of Ancient Egypt. Keep things simple and playable.
+
+## Design
+Add stuff to the wikis to enhance core game concepts like floor design, enemies, spells, items, etc. Just keep adding in ideas to start creating the core concepts to the game.
