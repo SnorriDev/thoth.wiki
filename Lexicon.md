@@ -15,16 +15,17 @@
 
 ### Pronouns
 
-Grammar will have suffix pronouns and object pronouns for each of the following.
+There are suffix and object pronouns in each grammatical person (1st-3rd). Suffix pronouns are used to express the subject of a Statement and possession. The 1st person refers to the player.
 
-* it - position of projectile during flight, enemy on contact
-* me - position of shooter
-
-Look here for information about pronouns in ME: http://www.ancient-egypt.org/_v3d/index.html
+* 1st person - the player
+* 2nd person - the entity affected by the spell
+* 3rd person - the mouse
+ 
+Look here for more information about pronouns in ME: http://www.ancient-egypt.org/_v3d/index.html.
 
 ### Nouns
 * tree `jAm`
-* bww `bit`
+* bee `bit`
 * sand `say`
 * sandstone `rwdt`
 
