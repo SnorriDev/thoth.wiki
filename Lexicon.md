@@ -15,7 +15,7 @@
 
 ### Pronouns
 
-There are suffix and object pronouns in each grammatical person (1st-3rd). Suffix pronouns are used to express the subject of a Statement and possession. The 1st person refers to the player.
+There are suffix and object pronouns in each grammatical person (1st-3rd). Suffix pronouns are used to express the subject of a Statement and possession. Object pronouns are used to express the object of a verb.
 
 * 1st person - the player
 * 2nd person - the entity affected by the spell
