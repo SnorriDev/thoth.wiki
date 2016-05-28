@@ -14,6 +14,7 @@ Once you beat a stage, you can go back to it and fight there?
 
 * **Outside stage** (Egyptian town/monuments). Fight people, not supernatural stuff.
 * **Valley of Kings** Raid different tombs (some of which are hidden, to different degrees of secrecy) to acquire lots of items and vocabulary. There are two bosses in the Valley of Kings, one of which opens a portal to the Pyramid, the other of which goes to the Nile.
+* The Pyramids are dope
 * The Nile floor goes to the Underworld
 
 ### Different Theme Ideas
