@@ -1,3 +1,3 @@
-TODO: add any concept art here!!
+Add concept art here!
 
-[](http://imgur.com/UIqgdPw)
+[](http://i.imgur.com/UIqgdPw.jpg)
