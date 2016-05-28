@@ -10,6 +10,12 @@ Thematically, there are multiple ways this could go. Venturing through the pyram
 
 ### Theme Examples
 
+Journey to Egyptian Underworld
+* Start out in Egypt
+* Fight some soldiers and mummies and stuff
+* Ride boat down Nile to Underworld
+* Fight Apophis or whatever his name is
+
 Journey to Egypt Theme
 * City
 * Forrest
