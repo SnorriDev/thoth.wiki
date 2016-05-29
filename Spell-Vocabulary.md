@@ -1,3 +1,5 @@
+Up to date vocabulary can be found in Lexicon.java.
+
 ### Locative Prepositions
 
 * to (position) `r`
