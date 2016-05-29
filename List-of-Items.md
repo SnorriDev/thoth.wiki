@@ -1,7 +1,7 @@
 Items are defined in the enum snorri.inventory.Item.ItemType.
 
 Item ID | Item Name | Slot Type | Max Quantity | Enchantable | Other Parameters | Notes
---- | --- | --- | --- | --- | ---
+--- | --- | --- | --- | --- | --- | ---
 0 | EMPTY | null | 1 | false | | Empty inventory slot
 1 | PAPYRUS | Papyrus | 1 | true | | Does the spell when you activate it from hotbar
 2 | HELMET | Armor | 1 | true | Block:2 | Enchant this to do something OnDamage
