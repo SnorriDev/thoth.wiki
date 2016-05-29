@@ -21,6 +21,8 @@ Tile textures have pixel dimensions 32x32. Gradient Tiles like sand should fit t
 * Grass
 * Column
 
+Tiles should be customized for every area of the game slightly, but should overall be of a similar theme. Check the floor design page for that information.
+
 ### Entities
 
 Entities are dynamic objects in the game world. Each Entity has a position in the world, as well as a radius. Thus, Entities can be easily moved around, and collisions between them can be detected. Although all Entities have circular colliders, their visual sprites can take any shape. One entity should have multiple sprites which can be alternated to create the appearance of walking, attacking, etc.
