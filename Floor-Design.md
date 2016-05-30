@@ -22,7 +22,7 @@ The other quest line branching from the Valley of Kings has floors which are lar
 
 ### Other Ideas
 
-We can try to incorporate some features of these into the story.
+Older ideas, some of which can be incorporated into the floors listed above.
 
 Journey to Egyptian Underworld
 * Start out in Egypt
