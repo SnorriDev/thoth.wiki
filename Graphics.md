@@ -1,6 +1,6 @@
 ## Art Style, in One Phrase
 
-> Fantasy ancient Egyptian pixel art
+> Fantasy pixel art that looks like Egyptian wall paintings
 
 ## Visual Elements
 
