@@ -16,7 +16,7 @@ Once you beat a stage, you can go back to it and fight there?
 * **Valley of Kings** Raid different tombs (some of which are hidden, to different degrees of secrecy) to acquire lots of items and vocabulary. There are two bosses in the Valley of Kings, one of which opens a portal to the Pyramid, the other of which goes to the Nile.
 * **The Pyramids** Mummies and stuff. This floor is not randomly generated, so there are puzzles to do.
 
-Floors with random generation:
+The other quest line branching from the Valley of Kings has floors which are largely randomly generated:
 * **The Nile** Go down the river (in a boat), avoiding crocodiles, pirates, and cataracts.
 * **The Underworld** Fight lots of slimy shit. Ultimate boss is the evil serpent Apophis.
 
