@@ -8,6 +8,10 @@ There should be multiple paths the player should go to, but with an overall endp
 
 Thematically, there are multiple ways this could go. Venturing through the pyramid, the path to reach the throne, climbing up to reach the home of the gods, etc.
 
+### Editing Floors
+
+Levels are saved in a binary format. Use the built-in level editor to easily edit floors.
+
 ### Probable Stage Progression
 
 Once you beat a stage, you can go back to it and fight there?
