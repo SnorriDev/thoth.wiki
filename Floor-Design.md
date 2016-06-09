@@ -10,7 +10,7 @@ Thematically, there are multiple ways this could go. Venturing through the pyram
 
 ### Editing Floors
 
-Levels are saved in a binary format. Use the built-in level editor to easily edit floors.
+Levels are saved in a binary format. Use the [built-in level editor](https://github.com/viking-sudo-rm/SpokenWord/releases/tag/editor) to easily design levels.
 
 ### Probable Stage Progression
 
