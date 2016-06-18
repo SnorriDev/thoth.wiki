@@ -14,18 +14,20 @@ Tile textures have pixel dimensions 32x32. Gradient Tiles like sand should fit t
 
 * Sand (Multiple varieties)
 * Wall (Multiply varieties)
-* Palm Tree
-* Water
-* Abyss
-* Rock
 * Grass
+* Palm Tree -- a tree tile whose corners are sand/grass (multiple varieties)
+* Marsh -- terrain that both boats and players can go through
+* Swamp -- solid land that is near water
+* Reeds -- plants growing near water
+* Water
+* Deep Water -- like the other water, but darker/deeper
+* Rock -- a rock tile whose corners are sand/grass (multiple varieties)
+* Abyss -- abyss tiles can be used to make big ass holes that nothing can go over (unless flying)
 * Column
-
-Tiles should be customized for every area of the game slightly, but should overall be of a similar theme. Check the floor design page for that information.
 
 ### Entities
 
-Entities are dynamic objects in the game world. Each Entity has a position in the world, as well as a radius. Thus, Entities can be easily moved around, and collisions between them can be detected. Although all Entities have circular colliders, their visual sprites can take any shape. One entity should have multiple sprites which can be alternated to create the appearance of walking, attacking, etc.
+Entities are dynamic objects in the game world. Each Entity has a position in the world, as well as a radius. Thus, Entities can be easily moved around, and collisions between them can be detected. Although all Entities have circular colliders, their visual sprites can take any shape. A "sprite" is the picture which is drawn for an entity each frame. Sprites will be stored in PNG format. An animation is a sequence of sprites that an entity goes through to represent some action (walking, shooting, etc.). Animations can be developed in applications like Flash and then exported as a bunch of PNG files.
 
 All units (the player, enemy mummies, etc.) will be represented as entities. In addition, projectiles which units fire are also entities. Finally, static scenery that doesn't quite fit into the grid (e.g. a large pyramid image) can be drawn as an entity.
 
