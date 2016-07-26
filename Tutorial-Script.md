@@ -12,4 +12,4 @@ Amazing! And look at that hieroglyph you found! You should go check it out.
 
 _After the player picks up the hieroglyph, pharoah's soldiers start to march into the room._
 
-Oh, I hear company up ahead. Take a sling and some ammo!
+Oh, it's the pharoah's soldiers! Take a sling and some ammo!
