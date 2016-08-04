@@ -2,9 +2,9 @@
 
 _Player spawns in room with tunnel leading off in one direction. After walking down the hallway, they run into Hotep, a scribe, who speaks to them._
 
-Hey! What are you doing down here? The inner temple archive is not open to the public. Are you one of the royal court? Tell the pharaoh that what we do is none of his business! Wait, never mind, you're just that new apprentice scribe from upstairs. I'm sorry! Here, why don't you try *moving* around down here.
-
 ###Movement
+
+Hey! What are you doing down here? The inner temple archive is not open to the public. Are you one of the royal court? Tell the pharaoh that what we do is none of his business! Wait, never mind, you're just that new apprentice scribe from upstairs. I'm sorry! Here, why don't you try *moving* around down here.
 
 _Use the **WASD** keys to move around._
 
