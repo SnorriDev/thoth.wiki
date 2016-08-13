@@ -1,4 +1,5 @@
-###Game Opening
+##Game Opening
+###(Side note: all of this should eventually be turned into large text boxes on the bottom with character heads.)
 
 _Player spawns in room with tunnel leading off in one direction. After walking down the hallway, they run into Hotep, a scribe, who speaks to them._
 
