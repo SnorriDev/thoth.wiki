@@ -62,9 +62,8 @@ _Shoot automatically from the sling by clicking in a
 
 ###Keep Exploring
 
-That'll show them! But what are they 
-              doing so deep in the temple? The pharoah must be up to something.
-              Quick, let's get out of here...
+That'll show them! But still, that was
+              close. Quick, let's get out of here..
 
 ###Urns
 
