@@ -16,5 +16,8 @@ Fight crocodiles, then the serpents who were set there to guard the book. Discov
 Move through the Valley of Kings again. State from before is saved. The Old Prince tomb is now open for you to go into.
 
 ## Old Prince Tomb
-Fight mummies and the Old Prince as the boss. Old Prince uses language-spells like you can. When you are about to pick up the book, Thoth intervenes and warns you not to. He gives you the choice of taking the book and getting its power or getting some other cool reward. The player chooses one option.
+Fight mummies and the Old Prince as the boss. Before you fight the Old Prince, he gives you a name to pray to in order to stop the flood (this name is Tawaret, or some variant). Praying to this name unleashes a destructive flood, and after the damage has been done, the ghost attacks you. Old Prince uses language-spells like you can. When you are about to pick up the book, Thoth intervenes and warns you not to. He gives you the choice of taking the book and getting its power or getting some other cool reward. The player chooses either to take the god's help or accept the book's responsibility for themselves.
+
+## Tawaret Fight
+Have to go back to the city of Memphis and kill the water beast summoned by Tawaret. The whole environment is submerged, so you need to use lots of spells to clear water/get across water.
 
