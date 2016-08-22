@@ -7,6 +7,4 @@
 * Alejandro Nodarse, artist
 
 **Level Design**
-* Marc Sarbu-Ferreira
-* Tomas Pablo
-* George Benz
+* 
