@@ -5,6 +5,8 @@
 
 **Art**
 * Alejandro Nodarse, artist
+* Demetri Sofides, artist
+* Adam Moftah, artist
 
 **Level Design**
 * 
