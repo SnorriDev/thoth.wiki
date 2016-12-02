@@ -1,4 +1,4 @@
-## Welcome to the SpokenWord Wiki!
+## Welcome to *the Book of Thoth* Wiki!
 
 *The Book of Thoth* is a 2D puzzle game set in Ancient Egypt. Unlock new hieroglyphs as you progress, and write spells with the words you know to defeat enemies and solve challenging puzzles. Enter a world where your power is limited only by your linguistic ingenuity.
 
