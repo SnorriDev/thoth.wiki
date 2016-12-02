@@ -13,11 +13,17 @@ Up-to-date vocabulary list can be found in [Lexicon.java](https://github.com/vik
 ### Adverbs
 * `nn` *not*
 * `aAw` *greatly*
+
   use to magnify the effect of spells
+
 * `wrt` comparative degree modifier
+
   use `wrt aAw` to increase the effect of `aAw`
+
 * `er` superlative degree modifier
+
   use `er aAw` to increase the effect of `aAw`
+
 
 ### Nouns
 
@@ -36,7 +42,7 @@ Up-to-date vocabulary list can be found in [Lexicon.java](https://github.com/vik
 
 ### Abstract Nouns
 
-Abstract concepts which give properties of other nouns. For example, `**rn** s` gives * **the name** of it*.
+Abstract concepts which give properties of other nouns. For example, `**rn** s` gives _**the name** of it_.
 
 * `st` *position*
 
