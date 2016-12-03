@@ -34,22 +34,34 @@ Up-to-date vocabulary list can be found in [Lexicon.java](https://github.com/vik
 * `xt1` *lava*
 * `snbt` *urn*
 * `Hnyt` *spike*
-* `anx` *glyph*
-* `ankh` *glyph*
+* `anx`/`ankh` *glyph*
 * `xt` *entity*
 * `wi1` *mummy*
 * `rwdt` *sandstone*
 
 ### Abstract Nouns
 
-Abstract concepts which give properties of other nouns. For example, `**rn** s` gives _**the name** of it_.
+Abstract concepts which give properties of other nouns that can be accessed with a possessive. For example, `**rn** s` gives _**name** of it_.
 
 * `st` *position*
+* `iry` *weapon*
+* `pr` *tile*
+* `rn` *name*
+* `nb`/`nbt` *owner*
+* `Axt` *flood*
+* `Da` *sandstorm*
 
-### Pronouns
+### Suffix Pronouns
 
-There are suffix and object pronouns in each grammatical person (1st-3rd). Suffix pronouns are used to express the subject of a Statement and possession. Object pronouns are used to express the object of a verb.
+Suffix pronouns can be added to a verb to form a statement. For example, `DAi=k s` means _you touch it (i.e. the mouse)_.
+* `i` *I*
 
-* 1st person - the player
-* 2nd person - the entity affected by the spell
-* 3rd person - the mouse
+  the player
+
+* `k`/`t` *you*
+
+  the entity on which the spell is cast
+
+* `s`/`f` *he/she*
+
+  the entity under the mouse (defined as an empty entity at the mouse position if no object exists there in game)
