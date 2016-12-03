@@ -53,7 +53,7 @@ Abstract concepts which give properties of other nouns that can be accessed with
 
 ### Suffix Pronouns
 
-Suffix pronouns can be added to a verb to form a statement. For example, `DAi=k s` means _you touch it (i.e. the mouse)_.
+Suffix pronouns can be added to a verb to form a statement. For example, `DAi=k s` means _**you** touch it (i.e. the mouse)_.
 * `i` _I_
 
   the player
@@ -84,7 +84,7 @@ Object pronouns refer to the same entities as their suffix equivalents, but can 
 
 ### Verbs
 
-Verbs which do not have suffix pronouns are commands: `**ms** n=s` means _**walk** to it_. Verbs with suffix pronouns form statements: `**mAA**=i sy` means _I **see** it_. Some verbs are transitive (they take objects), and some are intransitive.
+Verbs which do not have suffix pronouns are commands: `ms n=s` means _**walk** to it_. Verbs with suffix pronouns form statements: `mAA=i sy` means _I **see** it_. Some verbs are transitive (they take objects), and some are intransitive.
 
 * `in`/`ini` *move*
 * `ms` *move*
@@ -108,4 +108,4 @@ Verbs which do not have suffix pronouns are commands: `**ms** n=s` means _**walk
 ### Other
 * `jr` *if*
 
-  `bm **jr** DAi=k sy` means _explode **if** you touch it_
+  `bm jr DAi=k sy` means _explode **if** you touch it_
