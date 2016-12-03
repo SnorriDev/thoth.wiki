@@ -84,7 +84,7 @@ Object pronouns refer to the same entities as their suffix equivalents, but can 
 
 ### Verbs
 
-Verbs which do not have suffix pronouns are commands: `ms n=s` means _**walk** to it_. Verbs with suffix pronouns form statements: `mAA=i sy` means _I **see** it_. Some verbs are transitive (they take objects), and some are intransitive.
+Verbs which do not have suffix pronouns are commands: `ms n=s` means _**walk** to it_. Verbs with suffix pronouns form statements: `mAA=i sy` means _I **see** it_. Some verbs are transitive (i.e. they take objects), and some are intransitive.
 
 * `in`/`ini` *move*
 * `ms` *move*
