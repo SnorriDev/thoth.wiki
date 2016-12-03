@@ -41,7 +41,7 @@ Up-to-date vocabulary list can be found in [Lexicon.java](https://github.com/vik
 
 ### Abstract Nouns
 
-Abstract concepts which give properties of other nouns that can be accessed with a possessive. For example, `**rn** s` gives _**name** of it_.
+Abstract concepts which give properties of other nouns that can be accessed with a possessive. For example, `**rn** s` means _**name** of it_.
 
 * `st` *position*
 * `iry` *weapon*
@@ -54,14 +54,30 @@ Abstract concepts which give properties of other nouns that can be accessed with
 ### Suffix Pronouns
 
 Suffix pronouns can be added to a verb to form a statement. For example, `DAi=k s` means _you touch it (i.e. the mouse)_.
-* `i` *I*
+* `i` _I_
 
   the player
 
 * `k`/`t` *you*
 
-  the entity on which the spell is cast
+  the entity on which the spell is cast (depends on the item type)
 
-* `s`/`f` *he/she*
+* `s`/`f` *he*/*she*
+
+  the entity under the mouse (defined as an empty entity at the mouse position if no object exists there in game)
+
+### Object Pronouns
+
+Object pronouns refer to the same entities as their suffix equivalents, but can be used in the position of normal nouns.
+
+* `wi` *me*
+
+  the player
+
+* `tn` *you*
+
+  the entity on which the spell is cast (depends on the item type)
+
+* `sw`/`sy` *him*/*her*
 
   the entity under the mouse (defined as an empty entity at the mouse position if no object exists there in game)
