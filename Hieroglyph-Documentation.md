@@ -41,7 +41,7 @@ Up-to-date vocabulary list can be found in [Lexicon.java](https://github.com/vik
 
 ### Abstract Nouns
 
-Abstract concepts which give properties of other nouns that can be accessed with a possessive. For example, `**rn** s` means _**name** of it_.
+Abstract concepts which give properties of other nouns that can be accessed with a possessive. For example, `rn s` means _**name** of it_.
 
 * `st` *position*
 * `iry` *weapon*
