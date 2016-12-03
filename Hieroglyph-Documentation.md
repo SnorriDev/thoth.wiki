@@ -53,7 +53,7 @@ Abstract concepts which give properties of other nouns that can be accessed with
 
 ### Suffix Pronouns
 
-Suffix pronouns can be added to a verb to form a statement. For example, `DAi=k s` means _**you** touch it (i.e. the mouse)_.
+Suffix pronouns can be added to a verb to form a statement. For example, `DAi=k sy` means _**you** touch it (i.e. the mouse)_.
 * `i` _I_
 
   the player
