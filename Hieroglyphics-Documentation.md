@@ -68,7 +68,7 @@ Suffix pronouns can be added to a verb to form a statement. For example, `DAi=k 
 
 ### Object Pronouns
 
-Object pronouns refer to the same entities as their suffix equivalents, but can be used in the position of normal nouns.
+Object pronouns refer to the same entities as their suffix equivalents, but can be used in the same syntactic position as normal nouns.
 
 * `wi` *me*
 
@@ -81,3 +81,31 @@ Object pronouns refer to the same entities as their suffix equivalents, but can 
 * `sw`/`sy` *him*/*her*
 
   the entity under the mouse (defined as an empty entity at the mouse position if no object exists there in game)
+
+### Verbs
+
+Verbs which do not have suffix pronouns are commands: `**ms** n=s` means _**walk** to it_. Verbs with suffix pronouns form statements: `**mAA**=i sy` means _I **see** it_. Some verbs are transitive (they take objects), and some are intransitive.
+
+* `in`/`ini` *move*
+* `ms` *move*
+* `xpi` *walk*
+* `iw` *be*
+* `bm` *explode*
+* `mAX` *burn (unit)*
+* `nD` *heal (unit)*
+* `pA` *fly*
+* `mAA` *see (entity)*
+* `pH` *damage (entity)*
+* `qmA` *create (object)*
+* `rd` *grow (plant)*
+* `wn` *open (door)*
+* `sS` *write (object)*
+* `dbH` *pray to (name)*
+* `sqbH` *slow (unit)*
+* `sDi` *break (object)*
+* `DAi` *touch (object)*
+
+### Other
+* `jr` *if*
+
+  `bm **jr** DAi=k sy` means _explode **if** you touch it_
