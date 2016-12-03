@@ -16,11 +16,11 @@ Up-to-date vocabulary list can be found in [Lexicon.java](https://github.com/vik
 
   use to magnify the effect of spells
 
-* `wrt` comparative degree modifier
+* `wrt` *comparative degree modifier*
 
   use `wrt aAw` to increase the effect of `aAw`
 
-* `er` superlative degree modifier
+* `er` *superlative degree modifier*
 
   use `er aAw` to increase the effect of `aAw`
 
