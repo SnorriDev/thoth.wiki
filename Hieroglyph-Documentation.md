@@ -49,7 +49,7 @@ Abstract concepts which give properties of other nouns that can be accessed with
 * `rn` *name*
 * `nb`/`nbt` *owner*
 * `Axt` *flood*
-* `Da` *sandstorm*
+* `Da` *storm*
 
 ### Suffix Pronouns
 
