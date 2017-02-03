@@ -1,10 +1,6 @@
 ## Hotbar Layout
 
-The hot bar consists of three sections. The first section contains a weapon and armor slot. The second section contains two projectile slots, one of which is always selected. he third section contains three spell/papyrus slots. Pressing 1 or 2 selects the corresponding projectile from the second hot bar. Pressing 3, 4, or 5 activates the corresponding spell. When an item is on cooldown, its icon in the hotbar indicates the cooldown somehow. Hotbar items can be edited when the player reaches a chest. All item types can be stored in a chest. Spells on items can be modified when the player reaches an "enchanting chest" (name not final).
-
-### Armor
-
-A player's armor slot contains an armor item which typically boosts defense. Armor can be enchanted with a spell which is invoked when the player takes damage (with a cooldown). Basic armor is not enchantable, but once the player finds rarer armor, they can enchant it.
+In the bottom left corner is the player's weapon. In the top left are three papyrus slots and two orb slots. Pressing 1, 2, or 3 selects the corresponding papyrus from the second hot bar. Pressing 4 or 5 activates the corresponding papyrus.
 
 ### Weapons
 
@@ -21,3 +17,15 @@ Papyri are items whose spells can be invoked when the player presses a hotkey. E
 ## Spell Enchantment Progression
 
 Because basic projectiles can be enchanted, the player's first experience with enchanting will be with those. At some point, they will receive a papyrus as non-random loot. At some point after this, they will receive a common bow (which is an enchantable weapon) as non-common loot. Acquisition of armor, staffs, and rare items in the other categories will be RNG.
+
+Items are defined in the enum `snorri.inventory.Item.ItemType`.
+
+ID | Name | Type | Max | Enchant? | Other | Notes
+--- | --- | --- | --- | --- | --- | ---
+0 | EMPTY | null | 1 | false | | Empty inventory slot
+1 | PAPYRUS | Papyrus | 1 | true | | Does the spell when you activate it from hotbar
+2 | HELMET | Armor | 1 | true | Block:2 | Enchant this to do something OnDamage
+3 | SLING | Weapon | 1 | true | Sharp:34 | Enchant this to do something OnHit
+4 | PELLET | Projectile | 1 | true | | Enchant this to do something OnMove (not lost when shot)
+
+We will potentially add higher tier weapons that allow for more verbs/unique interactions.
