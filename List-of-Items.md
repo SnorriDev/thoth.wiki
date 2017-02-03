@@ -1,4 +1,4 @@
-Items are defined in the enum snorri.inventory.Item.ItemType.
+Items are defined in the enum `snorri.inventory.Item.ItemType`.
 
 ID | Name | Type | Max | Enchant? | Other | Notes
 --- | --- | --- | --- | --- | --- | ---
@@ -8,5 +8,4 @@ ID | Name | Type | Max | Enchant? | Other | Notes
 3 | SLING | Weapon | 1 | true | Sharp:34 | Enchant this to do something OnHit
 4 | PELLET | Projectile | 1 | true | | Enchant this to do something OnMove (not lost when shot)
 
-TODO: higher tier weapons (arrows, bows) with more verbs
-also staffs?
+We will potentially add higher tier weapons that allow for more verbs/unique interactions.
