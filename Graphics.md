@@ -1,6 +1,6 @@
-## Art Style, in One Phrase
-
 > Fantasy pixel art that looks like Egyptian wall paintings
+
+![](http://i.imgur.com/UIqgdPw.jpg)
 
 ## Visual Elements
 
