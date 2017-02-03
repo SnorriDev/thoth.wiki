@@ -15,3 +15,6 @@
 **Level Design**
 * Will Merrill
 * Diwakaran Ilangovan
+
+**Historical Accuracy**
+* Caitlin Kropp
