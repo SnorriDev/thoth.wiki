@@ -18,6 +18,8 @@ Papyri are items whose spells can be invoked when the player presses a hotkey. E
 
 Because basic projectiles can be enchanted, the player's first experience with enchanting will be with those. At some point, they will receive a papyrus as non-random loot. At some point after this, they will receive a common bow (which is an enchantable weapon) as non-common loot. Acquisition of armor, staffs, and rare items in the other categories will be RNG.
 
+## Items
+
 Items are defined in the enum `snorri.inventory.Item.ItemType`.
 
 ID | Name | Type | Max | Enchant? | Other | Notes
