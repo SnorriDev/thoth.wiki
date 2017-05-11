@@ -12,7 +12,7 @@ Puzzle level introducing more about mechanics. Discover at the end that the Soci
 * **First room.** Find a projectile modifier and `spike` spell. Need to spike a jar to open a secret passage in the wall.
 * This opens several doorways with a couple waves of melee enemies. Can use spike spell to hold them off until the room is clear.
 * Progress down one of the cleared hallways. All paths cross water onto the same shore. This can be done with a create spell, or a boat (you unlock both words).
-Once you cross the water, you fight a boss who uses explosion. After killing him, you unlock `bm`.
+* **Boss room.** Found across the water. After you kill the boss, you unlock `bm`.
 
 ## Big battle
 You discover that the Society of Set had coordinated a Libyan invasion (or other group). You go with the army to fight the invaders in the desert. Dope combat mission where you can use flames, etc.
