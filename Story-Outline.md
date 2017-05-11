@@ -1,11 +1,11 @@
 A place for getting together a general overview of the story progression.
-Early enemy: Society of Set. They have kidnapped your mentor or something.
+Early enemy: Society of Set. They steal the urn that you discover in the tutorial.
 
 ## Tutorial
 Tutorial sequence. The player is messing around in crypt under the Temple of Thoth. Accidentally wanders into old quarters of the Old Prince. Should use old formatted level as a guide when designing this level.
 
 ## Level 2
-Puzzle level introducing more about what you need. Find out that the Society of Set has kidnapped your mentor or something.
+Puzzle level introducing more about mechanics. Discover at the end that the Society of Set has stolen the urn you unlocked in the tutorial.
 * Unlock heal spell
 
 ## Society of Set
