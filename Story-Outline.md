@@ -1,10 +1,21 @@
-A place for getting together a general overview of the story progression
+A place for getting together a general overview of the story progression.
+Early enemy: Society of Set. They have kidnapped your mentor or something.
 
 ## Tutorial
-Tutorial sequence. The player is messing around in crypt under the Temple of Thoth. Accidentally wanders into old quarters of the Old Prince.
+Tutorial sequence. The player is messing around in crypt under the Temple of Thoth. Accidentally wanders into old quarters of the Old Prince. Should use old formatted level as a guide when designing this level.
 
-## Dialog with High Priest
-You ask the high priest where the book might be. He tells you that the legend says it's in the Nile location. You must go through the Valley of Kings to get there.
+## Level 2
+Puzzle level introducing more about what you need. Find out that the Society of Set has kidnapped your mentor or something.
+* Unlock heal spell
+
+## Society of Set
+* **First room.** Find a projectile modifier and `spike` spell. Need to spike a jar to open a secret passage in the wall.
+* This opens several doorways with a couple waves of melee enemies. Can use spike spell to hold them off until the room is clear.
+* Progress down one of the cleared hallways. All paths cross water onto the same shore. This can be done with a create spell, or a boat (you unlock both words).
+Once you cross the water, you fight a boss who uses explosion. After killing him, you unlock `bm`.
+
+## Big battle
+You discover that the Society of Set had coordinated a Libyan invasion (or other group). You go with the army to fight the invaders in the desert. Dope combat mission where you can use flames, etc.
 
 ## Valley of Kings
 Journey through the Valley to get through to the other side. Lots of enemies and tombs to raid for loot along the way. Old Prince tomb is sealed off
