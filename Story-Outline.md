@@ -6,6 +6,7 @@ Tutorial sequence. The player is messing around in crypt under the Temple of Tho
 
 ## Level 2
 Puzzle level introducing more about mechanics. Discover at the end that the Society of Set has stolen the urn you unlocked in the tutorial.
+* Use if to get across the water (blow up fountain heads), or just paint water with sandstorm
 * Unlock heal spell
 
 ## Society of Set
