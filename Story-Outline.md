@@ -1,38 +1,145 @@
-A place for getting together a general overview of the story progression.
-Early enemy: Society of Set. They steal the urn that you discover in the tutorial.
+***Book of Thoth Story Line***
 
-## Tutorial
-Tutorial sequence. The player is messing around in crypt under the Temple of Thoth. Accidentally wanders into old quarters of the Old Prince. Should use old formatted level as a guide when designing this level.
+*Intro Scene?*
 
-## Level 2
-Puzzle level introducing more about mechanics. Discover at the end that the Society of Set has stolen the urn you unlocked in the tutorial.
-* Use if to get across the water (blow up fountain heads), or just paint water with sandstorm
-* Unlock heal spell
+**Introduction/Tutorial**
+-   Set in ancient ruin
+-   Learn what the Book of Thoth is
+-   Learn how to write spells and cast them appropriately
+-   Meet ghost who helps you
 
-## Society of Set
-* **First room.** Find a projectile modifier and `spike` spell. Need to spike a jar to open a secret passage in the wall.
-* This opens several doorways with a couple waves of melee enemies. Can use spike spell to hold them off until the room is clear.
-* Progress down one of the cleared hallways. All paths cross water onto the same shore. This can be done with a create spell, or a boat (you unlock both words).
-* **Boss room.** Found across the water. After you kill the boss, you unlock `bm`.
+*Cut Scene (NOTE: cut scenes will be narrated in 3<sup>rd</sup> person)*
 
-## Big battle
-You discover that the Society of Set had coordinated a Libyan invasion (or other group). You go with the army to fight the invaders in the desert. Dope combat mission where you can use flames, etc.
+**Ambush**
+-   Come out of Tutorial ruin, get ambushed
+-   Combat level
+-   Fight the Society of Set
+-   Learn a basic understanding of who the Society of Set is
 
-## Valley of Kings
-Journey through the Valley to get through to the other side. Lots of enemies and tombs to raid for loot along the way. Old Prince tomb is sealed off
+*Cut Scene*
 
-## Nile Zone
-Fight crocodiles, then the serpents who were set there to guard the book. Discover that the book has already been looted. Some sort of clue points you to the tomb of the Old Prince.
+**Palace**
+-   Indoor Level
+-   Rebellious Escape from the Palace
+-   Told it’s too dangerous to explore outside the palace
+-   Escape using spells
 
-## Valley of Kings (again)
-Move through the Valley of Kings again. State from before is saved. The Old Prince tomb is now open for you to go into.
+*Cut Scene*
 
-## Old Prince Tomb
-Fight mummies and the Old Prince as the boss. Old Prince uses language-spells like you can. When you are about to pick up the book, Thoth intervenes and warns you not to. He gives you the choice of taking the book and getting its power or getting a cool reward (boom?) and a name to pray to in order to stop the flood. The player chooses either to take the god's help or accept the book's responsibility to stop the flood for themselves.
+**Ancient Temple of Set Ruin (Maybe temple of someone who is a part of
+the Society of Set)**
+-   Learn about Society of Set more
+    -   Learn that they want the Book of Thoth
+    -   Learn a 1 Dimensional reason for why they want the Book
+-   Room to Room
+-   Puzzle
+-   Walking in certain places activate cut scenes
 
-## Tawaret Fight
-Have to go back to the city of Memphis and kill the water beast summoned by Tawaret. The whole environment is submerged, so you need to use lots of spells to clear water/get across the water. Even after you save the day, the pharaoh exiles you for being a dangerous sorcerer.
+*Cut Scene: Going to learn more about the Society of Set*
 
-## Thoth Fight?
-Either you confront Thoth because he made you flood the city, or Thoth confronts you for not listening to him. He tells you that Egypt is doomed to fall to the Romans, and Egyptian culture will disappear. Player can choose to fight him at this point.
+**Tomb Raiding, Set of Tombs, Section of Gameplay, might not be Linear,
+might not have to visit all temples, different temples affect
+Order/Chaos?**
+-   Tomb of Tutankamen
+    -   Spell: ?
+-   Tomb of Hatshepsut
+    -   Spell: Teleport
+-   Tomb of Ramesses
+    -   Spell: Water Wave? Forcefield/Forcepush?
+-   Tomb of Akhenaten
+    -   Monotheist
+    -   Spell: Zap—sun ray that zaps target
+
+*Intersperse Story missions in the section, this is essentially a
+training section in which you gather spells and learn how to use them*
+
+**LAST RUIN IN THE SECTION/Gathering of the Society of Set**
+-   Walk in on meeting, learn some info
+-   They hear you…battle
+-   Learn: Society of Set want Book of Thoth for more complex reason,
+    they talk about Setna (player), more nuanced motivations, Great
+    Pyramid mentioned
+
+*Cut Scene*
+
+**Walk to the Great Pyramid**
+-   Fight off the Society of Set
+-   Get past natural obstacles
+
+*Cut Scene*
+
+**Great Pyramid**
+-   Find your way through the Great Pyramid
+-   Last room has map to the Book of Thoth
+-   Boss Battle with Society of Set Person (who?)
+-   Escape sequence where interior is collapsing
+    -   Timing based puzzles
+
+*Cut Scene: Reading the Map and following it from point to point*
+
+**Valley of Kings**
+-   Natural obstacles
+-   Perhaps more old ruins where you can change order/chaos
+
+*Cut Scene*
+
+**City Level (Memphis/Thebes?)**
+-   Citizens don’t know who you are
+-   Learn citizens’ views of the royal family
+
+*Cut Scene*
+
+**Crossing the Nile**
+-   Fight crocodiles
+
+*Cut Scene*
+
+**Meeting Set**
+-   Set lays out complex motivations for the Society of Set
+-   Explains why they dislike Setna
+-   Likes that Setna defeated them because he believes that the
+    strongest should prevail
+
+*Cut Scene: Thoth is introduced into the story*
+
+**Entrance to the Book of Thoth Temple**
+-   Temple located on Island guarded by serpents
+-   The ghost that has been helping you, appears to be changing slightly
+
+*Cut Scene: Thoth cut scene 2*
+
+**Thoth Temple Part I**
+-   Make your way to a room with an entrance to the underworld
+
+*Cut Scene: *
+
+**Underworld**
+-   DRASTICALLY DIFFERENT level from the rest in the game to this point
+    -   Different style, different lighting, different layers
+-   Meet Set for a 2<sup>nd</sup> time
+-   Opportunity to increase chaos
+-   Set sometimes helps you and sometimes makes things more difficult
+-   Puzzle
+
+*Cut Scene: Thoth—“Don’t touch my book!”*
+
+**Thoth Temple Part II**
+-   Ghost’s motivations change (he wants the book)
+-   Thoth wants no one to get the book
+-   Aquire Book of Thoth at end of Temple
+
+**STORY SPLITS**
+
+*Loose Ends:*
+-   *Set*
+-   *Thoth*
+-   *Ghost*
+-   *Book*
+
+*Branching Ideas/Possibilities*
+-   *Fighting Thoth*
+-   *Not taking the Book (getting boom), Ghost takes book*
+-   *Fighting Ghost*
+-   *Joining forces with Set*
+-   *Fighting Set*
 
