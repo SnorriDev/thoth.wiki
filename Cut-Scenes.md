@@ -7,3 +7,4 @@ Characters should be drawn to look like the sprites used in game so that they ar
 ## List of scenes
 * Post-tutorial cut-scene: a ghost appears to the main character and tells him about the book of Thoth.
 * Post-ambush cut-scene: interrogate one of the attackers; they tell you about the Society of Set.
+* Post-escape cut-scene: shows Setna leaving the palace (start of the adventure)
