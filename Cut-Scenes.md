@@ -10,4 +10,4 @@ Characters should be drawn to look like the sprites used in game so that they ar
 2. Post-ambush cut-scene: interrogate one of the attackers; they tell you about the Society of Set.
 
 
-3. Post-escape cut-scene: shows Setna leaving the palace (start of the adventure)
+Next: Post-escape cut-scene: shows Setna leaving the palace (start of the adventure)
