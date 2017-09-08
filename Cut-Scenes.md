@@ -5,6 +5,7 @@ The cut scenes should be roughly 1267 wide by 792 tall (I arbitrarily picked 126
 Characters should be drawn to look like the sprites used in game so that they are recognizable (but can be simplified or in different poses). [Textures](https://github.com/SnorriDev/thoth/tree/master/textures) and [animations](https://github.com/SnorriDev/thoth/tree/master/textures/animations) can be found in these folders.
 
 ## List of scenes
+For September 22nd:
 0. Explains who Prince Setna is and that he is training to become a sorcerer
 1. Post-tutorial cut-scene: a ghost appears to the main character and tells him about the book of Thoth.
 2. Post-ambush cut-scene: interrogate one of the attackers; they tell you about the Society of Set.
