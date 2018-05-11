@@ -1,4 +1,4 @@
-It seems to me that there are a lot of unnecessary complexities in our game that have gotten in the way of development. In other words, we have mechanics that do not serve much of a purpose, but add a lot of time to the development of code and levels. Therefore, I think that a good way to move toward a finished project would be to simplify level and combat mechanics to the point where building maps becomes much expedited.
+It seems to me that there are a lot of unnecessary complexities in our game that have gotten in the way of development. In other words, we have mechanics that do not serve much of a purpose, but add a lot of time to the development of code and levels. Therefore, I think that a good way to move toward a finished project would be to simplify level and combat mechanics. I identify one change in the spellcasting that would simplify the magic mechanics to the users and also note how our map format is way more complex than it needs to be.
 
 ## Spellcasting mechanics
 
