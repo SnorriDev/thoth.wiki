@@ -11,3 +11,10 @@ These mechanics are simpler than what we had before. They also introduce a natur
 ## Maps
 
 Originally, we envisioned using big open-worldy tiled maps. We then simplified this down to complex room graphs. It seems to me that both of these ideas are overly complicated. All we really need to facilitate natural language puzzles and combat is a linear sequence of puzzle rooms. So, this is exactly what we should define all the rooms in the game to be. The player proceeds from one room to the next, and then cannot return to the previous room afterwords. The whole game story becomes one sequence of rooms, and development is expedited since we can focus on building just the puzzles within in each room instead of the surroundings. In my opinion, the sacrifice in the detail of the level design is more than justified if we can actually finish developing levels.
+
+## More things to consider
+
+* Change to side-on platformer view (would actually be pretty simple, just add gravity)
+* Animate spell effect when a spell is cast
+* Necessity of art style? Could simplify textures to be more 8 bit
+* Necessity of bosses? Require a lot of work to develop
