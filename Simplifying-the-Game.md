@@ -18,3 +18,4 @@ Originally, we envisioned using big open-worldy tiled maps. We then simplified t
 * Animate spell effect when a spell is cast
 * Necessity of art style? Could simplify textures to be more 8 bit
 * Necessity of bosses? Require a lot of work to develop
+* Mana consumed in real time; like "gas" in Ethereum
