@@ -2,6 +2,7 @@
 * Will Merrill
 * Toby Jaroslaw
 * Griffin Solot-Kehl
+* Jack Seibert
 
 **Art**
 * Alejandro Nodarse
@@ -15,6 +16,7 @@
 **Level Design**
 * Will Merrill
 * Diwakaran Ilangovan
+* Toby Jaroslaw
 
-**Historical Accuracy**
+**Linguistic Consultant**
 * Caitlin Kropp
