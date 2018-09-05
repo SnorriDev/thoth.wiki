@@ -1,1 +1,1 @@
-Per ankh!
+_Speak magic. Unleash the power of language!_
