@@ -20,3 +20,6 @@
 
 **Historical and Linguistic Authenticity**
 * Caitlin Kropp
+
+**Other**
+* Bob Frank
