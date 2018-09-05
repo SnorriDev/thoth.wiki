@@ -18,5 +18,5 @@
 * Diwakaran Ilangovan
 * Toby Jaroslaw
 
-**Linguistic Consultant**
+**Historical and Linguistic Authenticity**
 * Caitlin Kropp
