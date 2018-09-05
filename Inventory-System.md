@@ -1,3 +1,9 @@
+The original conception of the Inventory presented below has been significantly simplified.
+
+
+***
+
+
 ## Hotbar Layout
 
 In the bottom left corner is the player's weapon. In the top left are three papyrus slots and two orb slots. Pressing 1, 2, or 3 selects the corresponding papyrus from the second hot bar. Pressing 4 or 5 activates the corresponding papyrus.
