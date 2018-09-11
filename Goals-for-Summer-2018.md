@@ -10,7 +10,6 @@
 * ~Open door~
 * Summon urn
 * Summon urn to bait trap
-* Have to summon writing urn to enchant weapon to solve puzzle
 * Fight snake
 * Create sandstorm to break blocks
 * Heat seek over abyss
@@ -32,3 +31,5 @@
 * Pull/push force mechanics
 * Blink mechanics on ball
 * Enemy sniper battle with heat seeking
+* Leave mine for someone to step on
+* Have to summon writing urn to enchant weapon to solve puzzle
