@@ -7,7 +7,9 @@
 
 ## Puzzle Ideas
 
-* Open door
+* ~Open door~
+* Summon urn
+* Summon urn to bait trap
 * Fight snake
 * Create sandstorm to break blocks
 * Heat seek over abyss
